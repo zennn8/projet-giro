@@ -1,0 +1,146 @@
+body {
+    background-color: lightpink;
+    font-family: Arial;
+}
+
+h1 {
+    color: darkred;
+}
+img {
+    width: 600px;
+}
+img {
+    width: 600px;
+    border-radius: 10px;
+}
+.dark-mode {
+    background-color: black;
+    color: white;
+}
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background-color: #f4f4f4;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.hero {
+    text-align: center;
+    padding: 30px;
+}
+
+.info {
+    padding: 20px;
+}
+
+.card {
+    background-color: #f4f4f4;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+.like-btn {
+    margin-top: 10px;
+    padding: 8px;
+    border: none;
+    border-radius: 5px;
+    background-color: #d81b60;
+    color: white;
+    cursor: pointer;
+}
+
+.like-btn:hover {
+    background-color: #b0154d;
+}
+
+/* Dark mode */
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+.dark-mode .card {
+    background-color: #2a2a2a;
+}
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+    margin: 0;
+    padding: 0;
+    color: #222;
+}
+h1 {
+    text-align: center;
+    font-size: 40px;
+    color: #d81b60;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 20px;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
+h2 {
+    font-size: 28px;
+    color: #1e3a8a;
+    text-align: center;
+    margin-top: 30px;
+    border-bottom: 3px solid #d81b60;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+h3 {
+    font-size: 20px;
+    color: #111;
+    margin-bottom: 10px;
+}
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333;
+}
+.card {
+    background: white;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+button {
+    background-color: #d81b60;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ad1457;
+    transform: scale(1.05);
+}
